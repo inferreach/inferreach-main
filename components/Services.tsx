@@ -1,34 +1,32 @@
 'use client'
 import { motion } from 'framer-motion'
-import { Target, Send, Database } from 'lucide-react'
+import { Database, Server, Cpu, Network, Activity } from 'lucide-react'
 
 const services = [
   {
+    icon: Server,
+    title: 'GTM Engineering',
+    description: 'Custom outbound infrastructure, workflow automation, and sales operations systems built from the ground up.',
+  },
+  {
     icon: Database,
-    title: 'GTM Data Engineering',
-    tag: 'Scaling Teams',
-    pricePrefix: 'Starting at',
-    priceAmount: '$2,500',
-    priceSuffix: '(One-time setup)',
-    description: 'Cleaning up your CRM and automating data waterfalls with Clay. We build the verification infrastructure to drastically reduce bounce rates and protect your domain reputation.',
+    title: 'Data Engineering',
+    description: 'Data extraction, enrichment, cleaning, validation, deduplication, and synchronization across your entire stack.',
   },
   {
-    icon: Send,
-    title: 'Outsourced SDR / BDR Pod',
-    tag: 'Immediate Pipeline',
-    pricePrefix: 'Starting at',
-    priceAmount: '$3,500',
-    priceSuffix: '/ month',
-    description: 'A managed outbound service to book meetings for your Account Executives. We use your clean data to run high-touch, highly targeted outreach and pipeline generation.',
+    icon: Cpu,
+    title: 'AI-Powered Automation',
+    description: 'Intelligent lead qualification, company research, classification, and AI-assisted workflows wired directly into your ops.',
   },
   {
-    icon: Target,
-    title: 'Lead Generation Sprint',
-    tag: 'Testing a Market',
-    pricePrefix: 'Starting at',
-    priceAmount: '$1,500',
-    priceSuffix: '(2-week pilot)',
-    description: 'A fixed-scope project to build a highly targeted prospect list. We deliver 500 to 1,000 verified leads using custom data waterfalls based on your ICP.',
+    icon: Network,
+    title: 'Systems Integration',
+    description: 'CRM integrations, custom API development, email infrastructure, and connecting disconnected business systems.',
+  },
+  {
+    icon: Activity,
+    title: 'Managed Infrastructure',
+    description: 'Deployment, monitoring, maintenance, optimization, and ongoing technical support for your critical pipelines.',
   },
 ]
 
@@ -42,7 +40,7 @@ export default function Services() {
           viewport={{ once: true }}
           className="section-title"
         >
-          Our Core Offers
+          Core Engineering Services
         </motion.h2>
         
         <motion.p 
@@ -52,7 +50,7 @@ export default function Services() {
           transition={{ delay: 0.1 }}
           className="section-subtitle"
         >
-          From data infrastructure to full-scale pipeline generation. We build the engine and drive it.
+          We don't provide generic templates. We engineer reliable, maintainable infrastructure tailored to your existing tech stack.
         </motion.p>
 
         <div className="service-grid">
@@ -69,21 +67,8 @@ export default function Services() {
                 <service.icon size={24} />
               </div>
               <div>
-                <h3>
-                  {service.title}
-                </h3>
-                <span className="service-badge">{service.tag}</span>
-                
-                {/* New Pricing Block */}
-                <div className="service-price-block">
-                  <span className="price-prefix">{service.pricePrefix}</span>
-                  <div className="price-main">
-                    <span className="price-amount">{service.priceAmount}</span>
-                    <span className="price-suffix">{service.priceSuffix}</span>
-                  </div>
-                </div>
-
-                <p>{service.description}</p>
+                <h3>{service.title}</h3>
+                <p className="mt-3">{service.description}</p>
               </div>
             </motion.div>
           ))}
