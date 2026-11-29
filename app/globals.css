@@ -1362,3 +1362,153 @@ footer {
   font-size: 0.95rem;
   line-height: 1.6;
 }
+
+
+/* Architecture Visualization */
+.architecture-viz {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 32px 0;
+  padding: 0 10px;
+}
+
+.arch-node {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #a1a1aa;
+  text-align: center;
+  font-family: var(--font-mono), monospace;
+}
+
+.arch-node.highlight {
+  background: rgba(255, 180, 84, 0.1);
+  border-color: rgba(255, 180, 84, 0.3);
+  color: #ffb454;
+  box-shadow: 0 0 15px rgba(255, 180, 84, 0.1);
+}
+
+.arch-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.05), rgba(255,255,255,0.2), rgba(255,255,255,0.05));
+  margin: 0 12px;
+  position: relative;
+}
+
+.arch-line::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffb454;
+  animation: flow-data 2s infinite linear;
+}
+
+@keyframes flow-data {
+  0% { left: 0%; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+}
+
+.text-amber { color: #ffb454; }
+
+/* ============================================
+   CAPABILITIES (Engineering Principles)
+============================================ */
+.capabilities-section {
+  padding: 120px 0;
+  background: transparent;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 64px auto;
+}
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.principle-card {
+  background: #10161b;
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s ease;
+}
+
+.principle-card:hover {
+  border-color: rgba(255, 180, 84, 0.3);
+  transform: translateY(-2px);
+}
+
+.principle-icon {
+  color: #ffb454;
+  margin-bottom: 20px;
+}
+
+.principle-card h4 {
+  color: #ffffff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.principle-card p {
+  color: #a1a1aa;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Tech Stack */
+.tech-stack-container {
+  text-align: center;
+}
+
+.tech-stack-label {
+  font-size: 0.75rem;
+  font-family: var(--font-mono), monospace;
+  color: #71717a;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 24px;
+}
+
+.tech-stack-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tech-pill {
+  padding: 8px 20px;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #d4d4d8;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.tech-pill:hover {
+  border-color: #ffb454;
+  color: #ffb454;
+  background: rgba(255, 180, 84, 0.05);
+}
