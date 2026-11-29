@@ -4,20 +4,24 @@ import { motion } from 'framer-motion'
 export default function HowItWorks() {
   const steps = [
     { 
-      title: '1. Data Engineering', 
-      desc: 'We clean your CRM, deduplicate records, and fix field governance so your reps finally trust the data.' 
+      title: '1. Discover', 
+      desc: 'We map your existing systems, identify operational bottlenecks, and define technical requirements.' 
     },
     { 
-      title: '2. Data Waterfall', 
-      desc: 'We build custom Clay/Apollo waterfall enrichments to find verified emails and maximize inbox placement.' 
+      title: '2. Architect', 
+      desc: 'We design a custom technical solution that fits perfectly around your current infrastructure.' 
     },
     { 
-      title: '3. Managed Outbound', 
-      desc: 'We act as your outsourced SDR team, launching high-touch, highly personalized outreach sequences.' 
+      title: '3. Engineer', 
+      desc: 'We build the custom pipelines, API integrations, and automation systems.' 
     },
     { 
-      title: '4. Pipeline Generation', 
-      desc: 'We handle the replies and book qualified meetings directly on your AEs\' calendars.' 
+      title: '4. Deploy', 
+      desc: 'We implement the solution directly into your team\'s actual workflow.' 
+    },
+    { 
+      title: '5. Optimize', 
+      desc: 'We monitor performance, resolve edge cases, and continuously improve the system.' 
     },
   ]
 
@@ -30,7 +34,7 @@ export default function HowItWorks() {
           viewport={{ once: true }}
           className="section-title"
         >
-          How we work together
+          Implementation Methodology
         </motion.h2>
         
         <motion.p 
@@ -40,10 +44,10 @@ export default function HowItWorks() {
           transition={{ delay: 0.1 }}
           className="section-subtitle"
         >
-          We solve the hardest part of outbound: data quality and email deliverability.
+          A rigorous engineering approach to solving go-to-market problems.
         </motion.p>
 
-        <div className="steps">
+        <div className="steps" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))' }}>
           {steps.map((step, index) => (
             <motion.div 
               key={step.title} 
@@ -53,9 +57,9 @@ export default function HowItWorks() {
               transition={{ duration: 0.4, delay: index * 0.1 }}
               className="step"
             >
-              <div className="step-number">{index + 1}</div>
-              <h4>{step.title.slice(3)}</h4>
-              <p>{step.desc}</p>
+              <div className="step-number" style={{ width: '48px', height: '48px', fontSize: '1.2rem' }}>{index + 1}</div>
+              <h4 className="mt-4">{step.title}</h4>
+              <p className="mt-2 text-sm">{step.desc}</p>
             </motion.div>
           ))}
         </div>
