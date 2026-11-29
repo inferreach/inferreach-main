@@ -1,32 +1,55 @@
 'use client'
 import { motion } from 'framer-motion'
-import { Database, Server, Cpu, Network, Activity } from 'lucide-react'
+import { Target, Server, Database } from 'lucide-react'
 
 const services = [
   {
+    icon: Target,
+    title: 'Managed Outbound Pod',
+    badge: 'Immediate Pipeline',
+    mostPopular: true,
+    pricePrefix: 'Starting at',
+    priceAmount: '$3,500',
+    priceSuffix: '/ month',
+    description: 'A fully managed outbound engine. We build the lists, write the sequences, and book meetings with your exact ICP.',
+    features: [
+      '1,000 verified contacts/mo',
+      'Dedicated domain warmup',
+      'Custom copy & A/B testing'
+    ],
+    cta: 'Book a Pilot →'
+  },
+  {
     icon: Server,
     title: 'GTM Engineering',
+    badge: 'Ongoing Ops',
+    mostPopular: false,
+    pricePrefix: 'Starting at',
+    priceAmount: '$3,500',
+    priceSuffix: '/ month',
     description: 'Custom outbound infrastructure, workflow automation, and sales operations systems built from the ground up.',
+    features: [
+      'HubSpot / Salesforce setup',
+      'Clay workflow automation',
+      'Custom data routing'
+    ],
+    cta: 'Discuss Architecture →'
   },
   {
     icon: Database,
     title: 'Data Engineering',
+    badge: 'Scaling Teams',
+    mostPopular: false,
+    pricePrefix: 'Starting at',
+    priceAmount: '$2,500',
+    priceSuffix: '(One-time)',
     description: 'Data extraction, enrichment, cleaning, validation, deduplication, and synchronization across your entire stack.',
-  },
-  {
-    icon: Cpu,
-    title: 'AI-Powered Automation',
-    description: 'Intelligent lead qualification, company research, classification, and AI-assisted workflows wired directly into your ops.',
-  },
-  {
-    icon: Network,
-    title: 'Systems Integration',
-    description: 'CRM integrations, custom API development, email infrastructure, and connecting disconnected business systems.',
-  },
-  {
-    icon: Activity,
-    title: 'Managed Infrastructure',
-    description: 'Deployment, monitoring, maintenance, optimization, and ongoing technical support for your critical pipelines.',
+    features: [
+      'Waterfall enrichment',
+      'Email verification APIs',
+      'CRM deduplication'
+    ],
+    cta: 'Fix Your Data →'
   },
 ]
 
@@ -53,7 +76,7 @@ export default function Services() {
           We don't provide generic templates. We engineer reliable, maintainable infrastructure tailored to your existing tech stack.
         </motion.p>
 
-        <div className="service-grid">
+        <div className="service-grid three-col">
           {services.map((service, index) => (
             <motion.div 
               key={service.title} 
@@ -66,9 +89,37 @@ export default function Services() {
               <div className="service-icon">
                 <service.icon size={24} />
               </div>
-              <div>
+              
+              <div className="service-content">
                 <h3>{service.title}</h3>
-                <p className="mt-3">{service.description}</p>
+                
+                <div className="service-badge-row">
+                  {service.mostPopular && (
+                    <span className="most-popular-tag">Most Popular</span>
+                  )}
+                  <span className="service-badge">{service.badge}</span>
+                </div>
+                
+                {/* Pricing Block */}
+                <div className="service-price-block">
+                  <span className="price-prefix">{service.pricePrefix}</span>
+                  <div className="price-main">
+                    <span className="price-amount">{service.priceAmount}</span>
+                    <span className="price-suffix">{service.priceSuffix}</span>
+                  </div>
+                </div>
+
+                <p className="service-desc">{service.description}</p>
+
+                <ul className="service-features">
+                  {service.features.map((feature, i) => (
+                    <li key={i}>{feature}</li>
+                  ))}
+                </ul>
+
+                <a href="https://calendly.com/hello-inferreach/30-minute-audit-call" target="_blank" rel="noopener noreferrer" className="service-cta">
+                  {service.cta}
+                </a>
               </div>
             </motion.div>
           ))}
