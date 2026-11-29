@@ -11,7 +11,7 @@ export default function Contact() {
           viewport={{ once: true }}
           className="section-title"
         >
-          Ready to fix your GTM data?
+          Ready to engineer your GTM infrastructure?
         </motion.h2>
         
         <motion.p 
@@ -21,7 +21,7 @@ export default function Contact() {
           transition={{ delay: 0.1 }}
           className="section-subtitle"
         >
-          Book a free 30-min audit. No commitment, just insights.
+          Let's discuss your current systems and identify the technical bottlenecks holding back your operations.
         </motion.p>
 
         <motion.div 
@@ -31,8 +31,8 @@ export default function Contact() {
           transition={{ delay: 0.2 }}
           className="contact-cta"
         >
-          <a href="https://calendly.com/hello-inferreach/30-minute-audit-call" target="_blank" rel="noopener noreferrer" className="btn-primary">
-            Book My Free Audit →
+          <a href="https://cal.com/inferreach/30min" target="_blank" rel="noopener noreferrer" className="btn-primary">
+            Discuss Your Infrastructure →
           </a>
         </motion.div>
         
