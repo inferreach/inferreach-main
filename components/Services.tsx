@@ -8,9 +8,6 @@ const services = [
     title: 'Managed Outbound Pod',
     badge: 'Immediate Pipeline',
     mostPopular: true,
-    pricePrefix: 'Starting at',
-    priceAmount: '$3,500',
-    priceSuffix: '/ month',
     description: 'A fully managed outbound engine. We build the lists, write the sequences, and book meetings with your exact ICP.',
     features: [
       '1,000 verified contacts/mo',
@@ -24,9 +21,6 @@ const services = [
     title: 'GTM Engineering',
     badge: 'Ongoing Ops',
     mostPopular: false,
-    pricePrefix: 'Starting at',
-    priceAmount: '$3,500',
-    priceSuffix: '/ month',
     description: 'Custom outbound infrastructure, workflow automation, and sales operations systems built from the ground up.',
     features: [
       'HubSpot / Salesforce setup',
@@ -40,9 +34,6 @@ const services = [
     title: 'Data Engineering',
     badge: 'Scaling Teams',
     mostPopular: false,
-    pricePrefix: 'Starting at',
-    priceAmount: '$2,500',
-    priceSuffix: '(One-time)',
     description: 'Data extraction, enrichment, cleaning, validation, deduplication, and synchronization across your entire stack.',
     features: [
       'Waterfall enrichment',
@@ -98,15 +89,6 @@ export default function Services() {
                     <span className="most-popular-tag">Most Popular</span>
                   )}
                   <span className="service-badge">{service.badge}</span>
-                </div>
-                
-                {/* Pricing Block */}
-                <div className="service-price-block">
-                  <span className="price-prefix">{service.pricePrefix}</span>
-                  <div className="price-main">
-                    <span className="price-amount">{service.priceAmount}</span>
-                    <span className="price-suffix">{service.priceSuffix}</span>
-                  </div>
                 </div>
 
                 <p className="service-desc">{service.description}</p>
