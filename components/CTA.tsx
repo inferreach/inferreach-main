@@ -9,7 +9,7 @@ export default function CTA() {
             Book a free 15‑minute consultation. We'll identify 3 quick wins for your GTM data — no obligation.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
-            <a href="https://cal.com/inferreach/30min" target="_blank" className="btn-primary">
+            <a href="https://calendly.com/hello-inferreach/30-minute-audit-call" target="_blank" className="btn-primary">
               Book your free call →
             </a>
             <a href="mailto:hello@inferreach.com" className="btn-ghost">
