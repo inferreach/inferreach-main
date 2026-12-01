@@ -21,7 +21,7 @@ export default function About() {
             on staff.
           </p>
           <div className="about-links">
-            <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener noreferrer">
+            <a href="https://linkedin.com/company/inferreach" target="_blank" rel="noopener noreferrer">
               LinkedIn →
             </a>
             <a href="mailto:hello@inferreach.com">
