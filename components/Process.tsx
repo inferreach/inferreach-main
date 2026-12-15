@@ -61,7 +61,7 @@ export default function Process() {
 
         <div className="text-center mt-12">
           <p className="text-[#8b96a3] text-base mb-5">Start with a free mini‑audit – no commitment required.</p>
-          <a href="https://cal.com/inferreach/30min" target="_blank" className="btn-primary">
+          <a href="https://calendly.com/hello-inferreach/quick-call-next-steps" target="_blank" className="btn-primary">
             Book your free call →
           </a>
         </div>

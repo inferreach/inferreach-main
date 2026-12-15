@@ -99,7 +99,7 @@ export default function Services() {
                   ))}
                 </ul>
 
-                <a href="https://calendly.com/hello-inferreach/30-minute-audit-call" target="_blank" rel="noopener noreferrer" className="service-cta">
+                <a href="https://calendly.com/hello-inferreach/quick-call-next-steps" target="_blank" rel="noopener noreferrer" className="service-cta">
                   {service.cta}
                 </a>
               </div>
