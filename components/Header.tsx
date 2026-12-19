@@ -14,6 +14,7 @@ export default function Header() {
         <nav className="desktop-nav">
           <a href="#why">Who it's for</a>
           <a href="#services">Services</a>
+          <Link href="/blog">Blog</Link>
           <a href="#process">How it works</a>
           <a href="#faq">FAQ</a>
           <a href="https://calendly.com/hello-inferreach/quick-call-next-steps" target="_blank" rel="noopener noreferrer" className="btn-outline">
