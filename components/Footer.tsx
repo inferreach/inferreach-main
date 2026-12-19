@@ -6,7 +6,7 @@ export default function Footer() {
     <footer>
       <div className="container footer-inner">
         <div className="footer-brand">
-          <Logo size={20} />
+          <Logo />
           <div>
             <span>© {new Date().getFullYear()} InferReach. All rights reserved.</span>
             <br />
