@@ -1,10 +1,35 @@
 'use client'
-import { ReactLenis } from 'lenis/react'
 
-export default function SmoothScroll({ children }: { children: React.ReactNode }) {
-  return (
-    <ReactLenis root options={{ lerp: 0.1, duration: 1.5, smoothWheel: true }}>
-      {children}
-    </ReactLenis>
-  )
+import { useEffect } from 'react'
+import Lenis from 'lenis'
+
+export default function SmoothScroll() {
+  useEffect(() => {
+    const isTouch =
+      window.innerWidth < 768 ||
+      window.matchMedia('(pointer: coarse)').matches
+
+    if (isTouch) return
+
+    const lenis = new Lenis({
+      duration: 1.1,
+      smoothWheel: true,
+    })
+
+    let rafId = 0
+
+    function raf(time: number) {
+      lenis.raf(time)
+      rafId = requestAnimationFrame(raf)
+    }
+
+    rafId = requestAnimationFrame(raf)
+
+    return () => {
+      if (rafId) cancelAnimationFrame(rafId)
+      lenis.destroy()
+    }
+  }, [])
+
+  return null
 }

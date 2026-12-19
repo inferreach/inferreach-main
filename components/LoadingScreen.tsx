@@ -48,7 +48,7 @@ export default function LoadingScreen() {
     <div className={`loading-screen ${fading ? 'is-fading' : ''}`}>
       <div className="loading-content">
         <div className="loading-logo">
-          <Logo size={64} />
+          <Logo />
         </div>
         <h1 className="loading-brand">InferReach</h1>
         <div className="loading-bar-wrap">

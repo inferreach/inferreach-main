@@ -1,5 +1,5 @@
 const CALENDLY_URL =
-  'https://calendly.com/hello-inferreach/quick-call-next-step'
+  'https://calendly.com/hello-inferreach/quick-call-next-steps'
 
 const coreOffers = [
   {
