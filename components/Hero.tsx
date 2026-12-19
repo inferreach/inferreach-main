@@ -38,7 +38,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="hero-actions"
           >
-            <a href="https://calendly.com/hello-inferreach/quick-call-next-steps" target="_blank" rel="noopener noreferrer" className="btn-primary">
+            <a href="https://calendly.com/hello-inferreach/quick-call-next-step" target="_blank" rel="noopener noreferrer" className="btn-primary">
               Discuss Your Infrastructure
             </a>
             <a href="#services" className="btn-secondary">
